@@ -7,9 +7,9 @@
   "citation_request": "If you use SPAM team products, the catalogs, the photometric redshifts, or the reduced images below, please cite:",
   "citations": [
     {
-      "text": "Larson & Davis et al. 2026, in prep",
+      "text": "Larson & Davis et al. 2026, arXiv:2610.35570",
       "note": "Survey overview and photometry catalog",
-      "url": ""
+      "url": "https://arxiv.org/abs/2610.35570"
     }
   ],
   "specz": {
