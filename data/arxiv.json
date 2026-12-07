@@ -1,22 +1,11 @@
 {
-  "generated_at": "2026-11-30T18:18:47.094403+00:00",
+  "generated_at": "2026-12-07T18:23:56.863969+00:00",
   "full_text_search": false,
   "tags": [
     "SPAM",
     "MINERVA"
   ],
   "papers": [
-    {
-      "id": "2026ApJS..287...51M",
-      "title": "MINERVA: A NIRCam Medium-band and MIRI Imaging Survey to Unlock the Hidden Gems of the Distant Universe",
-      "authors": "Muzzin, Adam, Suess, Katherine A., Marchesini, Danilo, Robbins, Luke, et al.",
-      "published": "2026-12-01",
-      "url": "https://ui.adsabs.harvard.edu/abs/2026ApJS..287...51M",
-      "source": "ads",
-      "tags": [
-        "MINERVA"
-      ]
-    },
     {
       "id": "2611.35791",
       "title": "Illuminating Hubble-Dark Galaxies at Cosmic Noon and Beyond with JWST/MINERVA UDS-DR0",
